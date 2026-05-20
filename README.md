@@ -4,6 +4,14 @@ This document describes how to stream Intel RealSense D435 camera data to a PICO
 
 The workflow is based on `XRoboToolkit-Orin-Video-Sender`, modified to support Intel RealSense D435 on an x86_64 Intel NUC without CUDA or Jetson-specific GStreamer plugins.
 
+## Acknowledgement
+
+This project is based on and inspired by the XRoboToolkit ecosystem and the discussion in:
+
+- https://github.com/XR-Robotics/XRoboToolkit-Unity-Client/issues/6
+
+Special thanks to the XR-Robotics team for the open-source XR teleoperation framework and RealSense integration discussions.
+
 ## Overview
 
 The streaming pipeline is:
